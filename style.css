@@ -1,0 +1,9 @@
+.background{
+    background-color: darkslategrey;
+}
+
+.image-icon{
+    height: 300px;
+    width: 600px;
+    border-radius: 5%;
+}
